@@ -14,7 +14,7 @@ def print_greeting():
     # Your code goes here. Remember to indent!
     python_is_fun = True
     if python_is_fun:
-        print("Python is fun!")
+        print("Exercise 0: Python is fun!")
 
 # Call the function
 print_greeting()
@@ -38,7 +38,7 @@ print_greeting()
 # - Ensure to provide feedback for non-alphabetical or invalid entries.
 
 def check_letter():
-    letter = input("Please enter a letter (a-z or A-Z): ")
+    letter = input("Exercise 1: Please enter a letter (a-z or A-Z): ")
     if len(letter) != 1 or not letter.isalpha():
         print("Invalid input. Please enter a single alphabetical letter.")
         return
@@ -74,7 +74,7 @@ check_letter()
 
 def check_voting_eligibility():   
     try:
-        age = int(input("Please enter your age: "))
+        age = int(input("Exercise 2: Please enter your age: "))
         if age < 0:
             print("Invalid age. Age cannot be negative.")
             return
@@ -111,9 +111,9 @@ check_voting_eligibility()
 
 def calculate_dog_years():
     try:
-        dog_age = int(input("Input a dog's age: "))
+        dog_age = int(input("Exercise 3: Input a dog's age: "))
         if dog_age < 0:
-            print("Invalid age. Age cannot be negative.")
+            print("Invalid input. Age cannot be negative.")
             return
     except ValueError:
         print("Invalid input. Please enter a valid number for the dog's age.")
@@ -145,7 +145,7 @@ calculate_dog_years()
 # - Use logical operators (`AND`, `OR`, `NOT`) in your if statements to handle multiple conditions.
 
 def weather_advice():
-    cold = input("Is it cold? (yes/no): ").strip().lower()
+    cold = input("Exercise 4: Is it cold? (yes/no): ").strip().lower()
     raining = input("Is it raining? (yes/no): ").strip().lower()
 
     is_cold = cold == 'yes'
@@ -182,7 +182,7 @@ weather_advice()
 # - Ensure to validate input formats and handle unexpected inputs gracefully.
 
 def determine_season():
-    month = input("Enter the month of the year (Jan - Dec): ").strip().title()
+    month = input("Exercise 5: Enter the month of the year (Jan - Dec): ").strip().title()
     try:
         day = int(input("Enter the day of the month: "))
         if day < 1 or day > 31:
@@ -232,7 +232,7 @@ def guess_number():
 
     for attempt in range(1, max_attempts + 1):
         try:
-            guess = int(input(f"Attempt {attempt}: Guess a number between 1 and 100: "))
+            guess = int(input(f"Exercise 6: Attempt {attempt}: Guess a number between 1 and 100: "))
             if guess < 1 or guess > 100:
                 print("Please guess a number within the range of 1 to 100.")
                 continue
@@ -254,7 +254,7 @@ def guess_number():
             print("Last chance!")
 guess_number()
 
-    
+
  
 
 
